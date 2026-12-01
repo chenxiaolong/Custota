@@ -7,7 +7,7 @@
     to update the actual links at the bottom of the file.
 -->
 
-### Unreleased
+### Version 6.11
 
 * When tapping on the notification, bring the existing app into the foreground if it is already open instead of starting another instance ([PR #234])
 * Update dependencies, including avbroot 3.40.0 to support OTAs that use zstd in the payload ([PR #235])
