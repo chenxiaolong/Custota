@@ -2,11 +2,12 @@
 name = "custota-selinux"
 license.workspace = true
 edition.workspace = true
+repository.workspace = true
 publish.workspace = true
 
 [dependencies]
 anyhow = "1.0.86"
-winnow-args = { version = "0.6.0", features = ["terminal-size"] }
+winnow-args = { version = "0.6.3", features = ["terminal-size"] }
 
 [dependencies.sepatch]
 git = "https://github.com/chenxiaolong/sepatch"
