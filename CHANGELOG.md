@@ -10,6 +10,7 @@
 ### Unreleased
 
 * When tapping on the notification, bring the existing app into the foreground if it is already open instead of starting another instance ([PR #234])
+* Update dependencies, including avbroot 3.40.0 to support OTAs that use zstd in the payload ([PR #235])
 
 ### Version 6.10
 
@@ -540,3 +541,4 @@ Changes:
 [PR #232]: https://github.com/chenxiaolong/Custota/pull/232
 [PR #233]: https://github.com/chenxiaolong/Custota/pull/233
 [PR #234]: https://github.com/chenxiaolong/Custota/pull/234
+[PR #235]: https://github.com/chenxiaolong/Custota/pull/235
