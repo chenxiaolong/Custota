@@ -7,6 +7,8 @@
     to update the actual links at the bottom of the file.
 -->
 
+### Unreleased
+
 ### Version 6.11
 
 * When tapping on the notification, bring the existing app into the foreground if it is already open instead of starting another instance ([PR #234])
