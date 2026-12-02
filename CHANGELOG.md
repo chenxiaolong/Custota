@@ -9,6 +9,8 @@
 
 ### Unreleased
 
+* Update dependencies for 17 QPR2 support ([PR #236])
+
 ### Version 6.11
 
 * When tapping on the notification, bring the existing app into the foreground if it is already open instead of starting another instance ([PR #234])
@@ -544,3 +546,4 @@ Changes:
 [PR #233]: https://github.com/chenxiaolong/Custota/pull/233
 [PR #234]: https://github.com/chenxiaolong/Custota/pull/234
 [PR #235]: https://github.com/chenxiaolong/Custota/pull/235
+[PR #236]: https://github.com/chenxiaolong/Custota/pull/236
