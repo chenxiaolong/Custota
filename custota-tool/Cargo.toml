@@ -28,7 +28,7 @@ winnow-args = { version = "0.6.3", features = ["terminal-size"] }
 
 [dependencies.avbroot]
 git = "https://github.com/chenxiaolong/avbroot"
-tag = "v3.40.0"
+tag = "v3.41.0"
 
 [build-dependencies]
 anyhow = "1.0.75"

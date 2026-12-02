@@ -11,4 +11,4 @@ winnow-args = { version = "0.6.3", features = ["terminal-size"] }
 
 [dependencies.sepatch]
 git = "https://github.com/chenxiaolong/sepatch"
-tag = "v0.6.0"
+tag = "v0.6.1"
