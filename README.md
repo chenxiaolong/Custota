@@ -364,8 +364,8 @@ When Custota checks for updates, it will:
 1. Download the update info file.
 2. Download the csig file listed in the `location_csig` field.
 3. Verify the signature of the csig. All further downloads of file entries in the csig are verified against the listed digests.
-4. Download the `metadata.pb` entry and validate the fields to determine if the OTA is suitable for installation on the device.
-5. Show the update prompt if the OTA fingerprint does not match the running system and the security patch level is newer than the running system.
+4. Download the `metadata.pb` entry and validate the fields to determine if the OTA is suitable for installation on the device. This includes making sure that security patch level is not older than the running system.
+5. Show the update prompt if the OTA fingerprint or the vbmeta digest of the OTA does not match the running system. The latter allows an OTA with an identical fingerprint but a different set of patch options (different Magisk version, root/rootless etc.) to be presented as an update.
 
 When the user chooses to install an update, Custota will repeat all but the last step above and then:
 
