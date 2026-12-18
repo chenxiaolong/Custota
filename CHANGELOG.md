@@ -9,6 +9,7 @@
 
 ### Unreleased
 
+* Make error details dialog content scrollable ([PR #238])
 * Update dependencies ([PR #239])
 
 ### Version 6.12
@@ -551,4 +552,5 @@ Changes:
 [PR #234]: https://github.com/chenxiaolong/Custota/pull/234
 [PR #235]: https://github.com/chenxiaolong/Custota/pull/235
 [PR #236]: https://github.com/chenxiaolong/Custota/pull/236
+[PR #238]: https://github.com/chenxiaolong/Custota/pull/238
 [PR #239]: https://github.com/chenxiaolong/Custota/pull/239
