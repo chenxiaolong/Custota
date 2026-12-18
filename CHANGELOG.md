@@ -9,6 +9,8 @@
 
 ### Unreleased
 
+* Update dependencies ([PR #239])
+
 ### Version 6.12
 
 * Update dependencies for 17 QPR2 support ([PR #236])
@@ -549,3 +551,4 @@ Changes:
 [PR #234]: https://github.com/chenxiaolong/Custota/pull/234
 [PR #235]: https://github.com/chenxiaolong/Custota/pull/235
 [PR #236]: https://github.com/chenxiaolong/Custota/pull/236
+[PR #239]: https://github.com/chenxiaolong/Custota/pull/239
