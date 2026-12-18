@@ -87,7 +87,7 @@ private fun clearBadJobSchedulerData(packageName: String, uid: Int?): Boolean {
             continue
         }
 
-        val (jobPackageName, jobUid) = try {
+        val [jobPackageName, jobUid] = try {
             path.inputStream().use { parseJobPackage(resolvePullParser(it)) } ?: continue
         } catch (e: Exception) {
             Log.w(TAG, "Failed to parse $path", e)

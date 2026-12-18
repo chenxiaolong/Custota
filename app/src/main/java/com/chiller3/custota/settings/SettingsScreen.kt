@@ -623,7 +623,7 @@ private fun SettingsContent(
                 )
             }
         } else {
-            itemsIndexed(certificates, key = { _, (c, _) -> c }) { index, (certificate, isSystem) ->
+            itemsIndexed(certificates, key = { _, [c, _] -> c }) { index, [certificate, isSystem] ->
                 val onLongClick = if (isSystem) {
                     null
                 } else {

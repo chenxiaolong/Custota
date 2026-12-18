@@ -140,7 +140,7 @@ class Notifications(
                 }
             }
 
-            for ((actionTextResId, actionIntent) in actions) {
+            for ([actionTextResId, actionIntent] in actions) {
                 val actionPendingIntent = PendingIntent.getService(
                     context,
                     0,
@@ -199,7 +199,7 @@ class Notifications(
                 setVisibility(Notification.VISIBILITY_PUBLIC)
             }
 
-            for ((actionTextResId, actionIntent) in actions) {
+            for ([actionTextResId, actionIntent] in actions) {
                 val actionPendingIntent = PendingIntent.getService(
                     context,
                     0,
