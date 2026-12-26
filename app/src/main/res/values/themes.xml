@@ -9,9 +9,8 @@
             This is the background in Android's splash screen and also the region outside the
             activity when performing a predictive back gesture from one activity to another within
             the same app.
-
-            This must be set statically. Keep this in sync with PreferenceDefaults.containerColor.
         -->
         <item name="android:colorBackground">?attr/colorSurfaceContainer</item>
+        <item name="switchPreferenceCompatStyle">@style/SwitchPreferenceCompat.Material3</item>
     </style>
 </resources>

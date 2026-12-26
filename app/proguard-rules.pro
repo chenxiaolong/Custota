@@ -13,7 +13,7 @@
 #}
 
 # Keep log tags.
--keepclasseswithmembers,allowoptimization,allowshrinking class com.chiller3.custota.** {
+-keepclasseswithmembers,allowoptimization,allowshrinking class org.evolution.updater.** {
     static final java.lang.String TAG;
 }
 
@@ -51,12 +51,12 @@
 }
 
 # Keep standalone CLI utilities
--keep class com.chiller3.custota.standalone.* {
+-keep class org.evolution.updater.standalone.* {
     void main(java.lang.String[]);
 }
 
 # These exception classes have no source-level differences, but are absolutely different
 # semantically. r8 wants to deduplicate them, which is just wrong.
--keep class com.chiller3.custota.updater.UpdaterThread$*Exception {
+-keep class org.evolution.updater.updater.UpdaterThread$*Exception {
     *;
 }

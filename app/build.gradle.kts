@@ -15,10 +15,18 @@ import org.eclipse.jgit.lib.ObjectId
 import org.gradle.kotlin.dsl.support.uppercaseFirstChar
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.json.JSONObject
+import org.gradle.api.provider.ValueSource
+import org.gradle.api.provider.ValueSourceParameters
+import java.time.Instant
+
+abstract class BuildTimestampSource : ValueSource<Long, ValueSourceParameters.None> {
+    override fun obtain(): Long = Instant.now().epochSecond
+}
+
+val buildTimestampProvider = providers.of(BuildTimestampSource::class.java) {}
 
 plugins {
     alias(libs.plugins.android.application)
-    alias(libs.plugins.compose.compiler)
     alias(libs.plugins.kotlin.parcelize)
     alias(libs.plugins.kotlin.serialization)
     alias(libs.plugins.protobuf)
@@ -120,7 +128,7 @@ val extraDir = layout.buildDirectory.map { it.dir("extra") }
 val archiveDir = extraDir.map { it.dir("archive") }
 
 android {
-    namespace = "com.chiller3.custota"
+    namespace = "org.evolution.updater"
 
     compileSdk {
         version = release(37) {
@@ -131,16 +139,16 @@ android {
     ndkVersion = "30.0.16248370"
 
     defaultConfig {
-        applicationId = "com.chiller3.custota"
+        applicationId = "org.evolution.updater"
         minSdk = 33
         targetSdk = 37
-        versionCode = gitVersionCode
-        versionName = gitVersionName
-
+        versionCode = 1
+        versionName = "cnb-1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         buildConfigField("String", "PROJECT_URL_AT_COMMIT",
             "\"${projectUrl}/tree/${gitVersionTriple.third.name}\"")
+        buildConfigField("long", "BUILD_UNIX_TIME", "${buildTimestampProvider.get()}L")
     }
     androidResources {
         generateLocaleConfig = true
@@ -176,8 +184,8 @@ android {
     }
     buildFeatures {
         aidl = true
-        compose = true
         buildConfig = true
+        viewBinding = true
     }
     lint {
         // The translations are always going to lag behind new strings being
@@ -228,13 +236,11 @@ protobuf {
 }
 
 dependencies {
-    implementation(libs.androidx.activity.compose)
-    implementation(platform(libs.androidx.compose.bom))
-    implementation(libs.androidx.compose.material3)
-    implementation(libs.androidx.compose.ui.tooling.preview)
+    implementation(libs.androidx.activity)
+    implementation(libs.androidx.appcompat)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.documentfile)
-    implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.androidx.fragment.ktx)
     implementation(libs.androidx.preference.ktx)
     implementation(platform(libs.bouncycastle.bom))
     implementation(libs.bouncycastle.pkix)
@@ -242,7 +248,6 @@ dependencies {
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.material)
     implementation(libs.protobuf.javalite)
-    debugImplementation(libs.androidx.compose.ui.tooling)
 }
 
 val archive = tasks.register("archive") {
