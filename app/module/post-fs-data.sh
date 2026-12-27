@@ -54,7 +54,7 @@ header Clear package manager caches
 ls -ldZ "${cli_apk%/*}"
 find /data/system/package_cache -name "${app_id}-*" -exec ls -ldZ {} \+
 
-run_cli_apk org.evolution.updater.standalone.ClearPackageManagerCachesKt
+run_cli_apk com.chiller3.custota.standalone.ClearPackageManagerCachesKt
 
 # On some devices, the UID for the app seems to get reassigned. If this happens,
 # nothing will clear out the old JobScheduler job and it still runs, despite it
@@ -64,7 +64,7 @@ run_cli_apk org.evolution.updater.standalone.ClearPackageManagerCachesKt
 
 header Clear bad JobScheduler data
 
-run_cli_apk org.evolution.updater.standalone.ClearBadJobSchedulerDataKt
+run_cli_apk com.chiller3.custota.standalone.ClearBadJobSchedulerDataKt
 
 # Bind mount the appropriate CA stores so that update_engine will use the
 # regular system CA store.

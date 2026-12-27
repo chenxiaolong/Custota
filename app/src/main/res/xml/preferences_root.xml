@@ -15,7 +15,7 @@
             app:summary="@string/pref_check_for_updates_desc"
             app:iconSpaceReserved="false" />
 
-        <org.evolution.updater.view.LongClickablePreference
+        <com.chiller3.custota.view.LongClickablePreference
             app:key="ota_source"
             app:persistent="false"
             app:title="@string/pref_ota_source_name"
@@ -105,7 +105,7 @@
             app:title="@string/pref_fingerprint_name"
             app:iconSpaceReserved="false" />
 
-        <org.evolution.updater.view.MonospacePreference
+        <com.chiller3.custota.view.MonospacePreference
             app:key="vbmeta_digest"
             app:persistent="false"
             app:title="@string/pref_vbmeta_digest_name"
@@ -141,7 +141,7 @@
         app:title="@string/pref_header_about"
         app:iconSpaceReserved="false">
 
-        <org.evolution.updater.view.LongClickablePreference
+        <com.chiller3.custota.view.LongClickablePreference
             app:key="version"
             app:persistent="false"
             app:title="@string/pref_version_name"

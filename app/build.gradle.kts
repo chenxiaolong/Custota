@@ -128,7 +128,7 @@ val extraDir = layout.buildDirectory.map { it.dir("extra") }
 val archiveDir = extraDir.map { it.dir("archive") }
 
 android {
-    namespace = "org.evolution.updater"
+    namespace = "com.chiller3.custota"
 
     compileSdk {
         version = release(37) {
