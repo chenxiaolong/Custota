@@ -151,7 +151,7 @@ android {
         buildConfigField("long", "BUILD_UNIX_TIME", "${buildTimestampProvider.get()}L")
     }
     androidResources {
-        generateLocaleConfig = true
+        generateLocaleConfig = false
     }
     sourceSets {
         getByName("main") {
