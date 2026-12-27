@@ -139,7 +139,7 @@ android {
     ndkVersion = "30.0.16248370"
 
     defaultConfig {
-        applicationId = "org.evolution.updater"
+        applicationId = "com.chiller3.custota"
         minSdk = 33
         targetSdk = 37
         versionCode = 1

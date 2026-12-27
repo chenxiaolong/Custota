@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 Custota System
+    SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <dimen name="settingslib_scrim_visible_height_trigger">56dp</dimen>
+    <dimen name="expanded_title_margin_start">24dp</dimen>
+    <dimen name="expanded_title_margin_end">24dp</dimen>
+</resources>

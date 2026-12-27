@@ -1,16 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    SPDX-FileCopyrightText: 2023-2026 Andrew Gunnerson
+    SPDX-FileCopyrightText: 2026 Custota System
     SPDX-License-Identifier: GPL-3.0-only
 -->
 <resources>
-    <style name="Theme.Custota" parent="Theme.Material3Expressive.DynamicColors.DayNight.NoActionBar">
-        <!--
-            This is the background in Android's splash screen and also the region outside the
-            activity when performing a predictive back gesture from one activity to another within
-            the same app.
-        -->
-        <item name="android:colorBackground">?attr/colorSurfaceContainer</item>
+    <style name="Theme.Custota" parent="AppTheme.NoActionBar">
         <item name="switchPreferenceCompatStyle">@style/SwitchPreferenceCompat.Material3</item>
+    </style>
+
+    <!-- Use DynamicColors.DayNight so Android 12+ automatically pulls Monet wallpaper colors -->
+    <style name="AppTheme" parent="Theme.Material3.DynamicColors.DayNight">
+        <item name="windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar">@bool/theme_is_light</item>
+        <item name="android:windowLightNavigationBar">@bool/theme_is_light</item>
+
+        <!-- Let Material 3 manage surface/background colors automatically -->
+        <item name="android:windowBackground">?attr/colorSurface</item>
+
+        <!-- Required for ListPreference and EditTextPreference dialogs to use M3 styling -->
+        <item name="alertDialogTheme">@style/AppTheme.AlertDialogTheme</item>
+    </style>
+
+    <style name="AppTheme.NoActionBar" parent="AppTheme">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="AppTheme.PopupMenuOverlapAnchor">
+        <item name="android:overlapAnchor">true</item>
+        <item name="android:dropDownVerticalOffset">8dp</item>
+        <item name="android:dropDownHorizontalOffset">-16dp</item>
+    </style>
+
+    <!-- Upgrade from Theme.AppCompat to ThemeOverlay.Material3 -->
+    <style name="AppTheme.AlertDialogTheme" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="dialogCornerRadius">28dp</item>
     </style>
 </resources>

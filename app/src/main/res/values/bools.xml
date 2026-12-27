@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 Custota System
+    SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <bool name="theme_is_light">true</bool>
+</resources>

@@ -127,4 +127,20 @@
     <string name="alert_csig_cert_load_failure">Failed to load csig certificate.</string>
     <string name="alert_browser_not_found">No web browser is available.</string>
     <string name="alert_documentsui_not_found">Android\'s builtin file manager (DocumentsUI) is unavailable.</string>
+
+    <!-- LineageOS Updater Screen -->
+    <string name="lineage_os_title">Evolution X\n23.2</string>
+    <string name="lineage_android_version">Android 16</string>
+    <string name="lineage_build_date">June 17, 2026</string>
+    <string name="lineage_last_checked">Last checked: June 22, 2026 (1:33 PM)</string>
+    <string name="lineage_no_updates">No new updates found. To manually check for\nnew updates, use the Refresh button.</string>
+    <string name="lineage_card_title">LineageOS 23.2</string>
+    <string name="lineage_card_action_delete">DELETE</string>
+    <string name="list_no_updates">No new updates found. To manually check for\nnew updates, use the Refresh button.</string>
+
+    <!-- Toolbar Menu Strings -->
+    <string name="menu_refresh">Refresh</string>
+    <string name="local_update_import">Local update</string>
+    <string name="menu_preferences">Preferences</string>
+    <string name="menu_show_changelog">Show changelog</string>
 </resources>

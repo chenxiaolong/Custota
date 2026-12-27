@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 Custota System
+    SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <color name="theme_primary">#212121</color>
+    <color name="theme_primary_dark">#1c1c1c</color>
+    <color name="theme_accent">#80D9B0</color>
+    <color name="background">#1B1B1B</color>
+    <color name="toolbar_collapsed">#262626</color>
+
+    <color name="inverted">#f5f5f5</color>
+</resources>

@@ -12,4 +12,16 @@
         -->
         <item name="singleLineTitle">false</item>
     </style>
+
+    <style name="Theme.CollapsingToolbar.Settings" parent="ThemeOverlay.Material3.ActionBar">
+        <item name="colorControlNormal">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="CollapsingToolbarTitle.Collapsed" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/inverted</item>
+    </style>
+
+    <style name="CollapsingToolbarTitle.Expanded" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@android:color/transparent</item>
+    </style>
 </resources>

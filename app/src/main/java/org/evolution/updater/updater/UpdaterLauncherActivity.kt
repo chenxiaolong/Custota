@@ -10,6 +10,7 @@ import android.content.Intent
 import android.os.Bundle
 import org.evolution.updater.Permissions
 import org.evolution.updater.settings.SettingsActivity
+import org.evolution.updater.updateractivity.UpdaterActivity
 
 class UpdaterLauncherActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {

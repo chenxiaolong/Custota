@@ -7,11 +7,13 @@ package org.evolution.updater
 
 import android.app.Application
 import android.util.Log
+import com.google.android.material.color.DynamicColors
 import java.io.File
 
 class MainApplication : Application() {
     override fun onCreate() {
         super.onCreate()
+        DynamicColors.applyToActivitiesIfAvailable(this)
 
         val oldCrashHandler = Thread.getDefaultUncaughtExceptionHandler()
 
