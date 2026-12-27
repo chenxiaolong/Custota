@@ -1,0 +1,14 @@
+/*
+ * SPDX-FileCopyrightText: 2026 The Evolution X Project
+ * SPDX-License-Identifier: GPL-3.0-only
+ */
+
+android_library {
+    name: "Custota-preference-ktx-shim",
+    srcs: ["src/**/*.kt"],
+    static_libs: [
+        "androidx.preference_preference",
+    ],
+    sdk_version: "current",
+    min_sdk_version: "33",
+}
